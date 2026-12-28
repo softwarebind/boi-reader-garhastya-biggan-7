@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "slug": "garhastya-biggan-7",
+  "repo": "softwarebind/boi-reader-garhastya-biggan-7",
+  "title": "গার্হস্থ্য বিজ্ঞান",
+  "subtitle": "সপ্তম শ্রেণি",
+  "classLevels": [
+    7
+  ],
+  "source": "NCTB",
+  "cover": "cover.webp",
+  "pageDir": "pages",
+  "pageCount": 144,
+  "totalPages": 144,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-28T19:44:12.812Z"
+}
